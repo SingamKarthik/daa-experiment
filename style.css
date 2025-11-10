@@ -1,0 +1,113 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #111;
+  margin: 0;
+}
+header {
+  background: #0078D7;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+}
+main {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+section {
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 1.5rem;
+}
+h2 { color: #0078D7; }
+input, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+button {
+  background: #0078D7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover { background: #005fa3; }
+.output {
+  margin-top: 1rem;
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow-x: auto;
+}
+.dp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  table-layout: auto;
+  word-wrap: break-word;
+}
+.dp-table th, .dp-table td {
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  text-align: center;
+  white-space: nowrap;
+}
+.dp-table th {
+  background: #0078D7;
+  color: white;
+}
+.highlight {
+  background: #d1fae5;
+  border-left: 4px solid #10b981;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+pre {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+  display: none;
+}
+.toggle-btn {
+  background: #10b981;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+@media (max-width: 768px) {
+  .dp-table, .dp-table th, .dp-table td {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    text-align: left;
+  }
+  .dp-table th {
+    background: #0078D7;
+    color: white;
+    text-align: center;
+  }
+  .dp-table tr {
+    border: 1px solid #d1d5db;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    background: white;
+  }
+  .dp-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #0078D7;
+    display: block;
+    margin-bottom: 4px;
+  }
+}
